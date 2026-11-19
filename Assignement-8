@@ -6,9 +6,9 @@
 </head>
 <body>
     <h3 id="top">Links demo</h3>
-    <p><a href="https://www.google.com" target="_blank">External link</a></p>
+    <p><a href="https://www.youtube.com" target="_blank">External link</a></p>
     <p><a href="#bottom">Jump to bottom</a></p>
-    <p><a href="mailto:student@example.com">Email us</a></p>
+    <p><a href="mailto:student@abes.com">Email us</a></p>
     <p>Logo</p>
     <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAMAAABC4vDmAAAAZlBMVEX/////AAD/m5v/Gxv/0dH/+/v/6Oj/4+P/vLz/n5//Ly//9/f/7Oz/xsb/1tb/Y2P/tLT/pKT/Pj7/enr/i4v/cHD/UlL/SEj/JCT/Dw//3Nz/wcH/hYX/Xl7/kpL/ra3/Nzf/amqpwUu1AAACSklEQVR4nO2a226jMBRF8RgwBnOn5ZY20///yYFUido++DLZyaDRXs9IWQJnn2MfRxEhhBBCCCGEEEIIIYQQQggh/wGFMalaqrgs1yxrmnOr9a8bWrfnpsmytSzjSqnUmOKxNslS6qF/qV/HLp+kFA6kzPNufK1f+kGXS/IQpaqfXBo2pr6CKxWn+R6lnfkEfluqu1dpZ1RQqTeEkxBvSKd3jJMQA84pvXs9XZlTmFSLchKihUnVOKka5WRynFRuQFIxbEltMY+K0AznJEQGkgKuc9xKH5BSqKTq7T/jbBe+0WOcEnsiyOYUIlVjqnIx2qWqaAkojSOm6SvsHYKMt5e5en/DDiNl7M3dLrU91HpqTZj0VPbs/JTaO1MvqRnTUyn7r1yltuT3qpEYqcVXKkpajyq5PFlq+1MMTi2MVBUgFbnjAVOR4yCp7Xl7rv18/O8oA6WiwhoPJURqDZXaUsuSt+s/koprS7RhpEI/3/JhfR7z+cIWeqIdoYBZ6CGRkJydJRATCQHh6VNonpzoyqtvxkh5FuSi9Tu/whTk1L5MPqWS9beXEqp18WnyjHdDDGry3O2w8evvLoDaYdfGIT57frkLoI2DY4s1hyjBtliuzWgYoM3oMbfthzzgOORREPLQbMY0CQc9XkQd7e98oJwijZPSMKlDHu7jxiDvOKdjDoxAo7UOO1rDDCHx4+QDjmt3vg62cyldr07K6eGD7RuXKwCqqq5XAPTXKwD7HYDbFYDlCVcACCGEEEIIIYQQQgghhBBCCHkOfwDJASQvxukFvAAAAABJRU5ErkJggg==" alt="College Logo" width="100" height="100">
     <div style="margin-top: 250px;" id="bottom">
